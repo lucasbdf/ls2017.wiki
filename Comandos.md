@@ -1,4 +1,4 @@
-Crie o comando necessário para realizar as seguintes tarefas.
+## **Crie o comando necessário para realizar as seguintes tarefas.**
 
 a)Comando necessário para exibir o conteúdo de um arquivo, via linha de comandos, com as linhas numeradas.
 
@@ -16,7 +16,7 @@ d)Comando necessário para listar todos os arquivos com a extensão .java que po
 
 -> $ ls -f main.java
 
-**Atividade Supervisionada**
+## **Atividade Supervisionada**
 
 (i) qual a função do comando history
 
