@@ -10,6 +10,24 @@ Swift - [AppCode](https://www.jetbrains.com/objc/), [Scade](http://www.scade.io/
 
 (ii)
 
+[Ideone](https://ideone.com/) e [Repl.it](https://repl.it/)
+
 (iii)
 
-(iiiv)
+Java - [Junit](http://junit.org/junit4/)
+
+C# - [Framework - Microsoft Unit Test](https://msdn.microsoft.com/en-us/library/hh694602.aspx)
+
+JavaScript - [Junit](http://junit.org/junit4/)
+
+Swift - [XCTEST](https://developer.apple.com/documentation/xctest)
+
+(iv)
+
+Java - 
+
+C# - 
+
+JavaScript - 
+
+Swift - 
