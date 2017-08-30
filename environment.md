@@ -24,10 +24,10 @@ Swift - [XCTEST](https://developer.apple.com/documentation/xctest)
 
 (iv)
 
-Java - 
+Java - [Java PAckage Manager](http://www.liferaysavvy.com/2016/11/java-package-manager-jpm.html)
 
-C# - 
+C# - f
 
-JavaScript - 
+JavaScript - [Bower](https://bower.io/)
 
 Swift - 
