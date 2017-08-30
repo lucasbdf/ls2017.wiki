@@ -1,7 +1,10 @@
 (i)
 Java - [NetBeans](https://netbeans.org/), [JDeveloper](http://www.oracle.com/technetwork/developer-tools/jdev/overview/index-094652.html), [Eclipse](http://www.eclipse.org/)
-C# - [SharpDevelop](http://www.icsharpcode.net/), [visualstudio](https://www.visualstudio.com/pt-br/?rr=https%3A%2F%2Fgithub.com%2Fsamuelrcosta%2Fls2017%2Fwiki%2Fenvironment), [http://www.monodevelop.com/](monodevelop)
+
+C# - [SharpDevelop](http://www.icsharpcode.net/), [visualstudio](https://www.visualstudio.com/pt-br/?rr=https%3A%2F%2Fgithub.com%2Fsamuelrcosta%2Fls2017%2Fwiki%2Fenvironment), [Monodevelop](http://www.monodevelop.com/)
+
 JavaScript - [Eclipse](http://www.eclipse.org/), [Aptana](http://www.aptana.com/), [WebStorm](https://www.jetbrains.com/webstorm/)
+
 Swift - [AppCode](https://www.jetbrains.com/objc/), [Scade](http://www.scade.io/#multi-language), [Xcode](https://developer.apple.com/xcode/)
 
 (ii)
