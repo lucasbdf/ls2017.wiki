@@ -2,7 +2,6 @@
 
 R:297 produtos/serviços
 
-
 (b) quantos produtos/serviços você conhece?
 R:33 produtos/serviços
 
