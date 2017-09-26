@@ -1,4 +1,4 @@
-B)
+## B)
 * 1 - Pipeline as Code
 * 10 - Client-directed query
 * 23 - Spec-based codegen 
@@ -11,7 +11,7 @@ B)
 * 99 - Physical Web
 * 101 - Spring Cloud
 
-C)
+## C)
 * 1 - Pipeline as Code
 * 10 - Client-directed query
 * 54 - Overambitious API gateway
